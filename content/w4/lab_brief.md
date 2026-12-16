@@ -29,6 +29,7 @@ Building new columns to answer questions is week 5 work, and so is handling miss
 | `data/green_2026_q3_raw.csv` | Input | Last week's trips as CSV, with problems added on purpose |
 | `data/taxi_zone_lookup_raw.csv` | Input | Borough and name of each location ID, with text problems added |
 | `data/processed/` | Output | Created when you run the notebook or the script |
+| `homework.md` | Homework | Preprocess the Airbnb dataset on your own |
 
 ### Codes in the data dictionary
 
@@ -148,6 +149,10 @@ A notebook is for trying things out. A script runs the same steps the same way e
 - Copy only the cells that change the data. Cells that only look, such as `head()`, `len()` or the small practice tables, stay in the notebook.
 - Open a terminal in `w4/` and run `uv run python preprocessing.py`. Run it after each function to catch errors early.
 - A finished script prints `trips: 128815 -> 127686` and `zones: 265`.
+
+## Homework
+
+Preprocess the Airbnb dataset on your own, using the steps from this lab: decide what to keep, find the errors and preprocess them. List the missing values but do not fill them: that is week 5. The steps, rules and submission are in `homework.md`. Due before the week 5 lab.
 
 ## Self-study
 
